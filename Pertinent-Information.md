@@ -18,10 +18,10 @@ As a result, refuse bounces off the beach cleaner's deflector moldboard and is d
 Working:   https://youtu.be/RNtKoksa-_w
 This is a direct solution for the problem and the components involved here are:
    
-    |Components|Work|
-    |----------|-----|
-    |Moldboard|Controls cleaning depth and levels the uneven surface|
-    |
+   | Component | Work |
+   |-----------|------|
+   |Moldboard|Levels the sand and decides the cleaning depth|
+   |Conveyor's Belt with tines on it|
 
 
 
