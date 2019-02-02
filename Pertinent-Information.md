@@ -21,7 +21,8 @@ This is a direct solution for the problem and the components involved here are:
    | Component | Work |
    |-----------|------|
    |Moldboard|Levels the sand and decides the cleaning depth|
-   |Conveyor's Belt with tines on it|
+   |Conveyor's Belt with tines on it|Takes the trash with it|
+   |
 
 
 
