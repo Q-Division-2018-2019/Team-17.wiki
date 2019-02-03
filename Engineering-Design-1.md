@@ -33,11 +33,11 @@
 
   |Sl.no|Objectives|
   |-----|----------|
-  |01|Accuracy|
-  |02|Reasonability in costing|
-  |03|Long Range Tracking|
-  |04|Operational Saftey|
-  |05|Easy Operation|
+  |01|Work time should be more|
+  |02|Work on both wet and dry soil|
+  |03|Automatic|
+  |04|Moderate cost|
+  |05|Work in all climatic conditions(Resistive towards natural phenomenon.)|
 
 
 ## Pairwise Comparision Chart
@@ -73,11 +73,11 @@ Design an efficient beach cleaning bot which should work for longer time ,should
 
 1. Identify the trash on its own.
 2. Indications of Low battery and filled bin. 
-3. Level the sand.
+3. Level the sand surface.
 
 **Problem definition version 1.3**
 
-Design an efficient beach cleaning bot which should work for longer time,should work in all environments and detect the trash on its own(automatic)which should be moderate in pricing. The machine should work both on wet and dry sand.The size of the machine should not be more than (3*3*3)cubic.ft and weight should not exceed 5Kg. The machine should identify trash upto 10ft. The machine should not cost more than 10000 rupees. The machine should notify with a beep sound once the bin is filled completely and after cleaning operations are over it should level the sand.
+Design an efficient beach cleaning bot which should work for longer time,should work in all environments and detect the trash on its own(automatic)which should be moderate in pricing. The machine should work both on wet and dry sand.The size of the machine should not be more than ______ cubic.ft and weight should not exceed __Kg. The machine should identify trash upto ___ft. The machine should not cost more than _________rupees. The machine should notify with a beep sound once the bin is filled completely and after cleaning operations are over it should level the sand surface.
 
 
 
