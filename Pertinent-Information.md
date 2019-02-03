@@ -21,8 +21,28 @@ This is a direct solution for the problem and the components involved here are:
    | Component | Work |
    |-----------|------|
    |Moldboard|Levels the sand and decides the cleaning depth|
-   |Conveyor's Belt with tines on it|Takes the trash with it|
-   |
+   |Conveyor's Belt with tines on it|Takes the trash along with it|
+* The tines are made of stainless steel and individually replaceable.
+   
+* There are tiny perforations on the conveyor's belt which allow the sand to fall back on the ground.They also help in removing very small waste materials like chocolate wrapper.
+
+* This a machine attached to a tractor and needs to be driven and mainly it cleans its way.
+
+* This machine is completely mechanical and is an existing solution for the need.
+
+Citations:
+ H.Barber & sons
+ Naugatuck, Connecticut, USA.
+ History:  http://www.hbarber.com/AboutUs/History.html
+
+
+ **2.SIFTING BEACH CLEANERS**
+ 
+Beach cleaners that employ sifting technology use a cutting edge to lift all the sand from the beach on to a vibrating screen. The screen then sifts the unwanted materials from the sand, while the sand returns to the beach, and the remaining debris is deposited in the bucket.
+The sand sifter elevates the sand and utilizes a sifting screen to sieve the debris. The debris is then deposited into the collector. There are three interchangeable screens with mesh sizes of 3/16", 3/8" & 1/2". Different sieve size is determined by the application. The sand sifter's smaller mesh is used for ultra fine cleaning and the larger mesh allows for deeper cleaning and rapid sifting speed in wet sand. The operator, while the machine is in use, can easily adjust the cleaning depth, from 0-4".
+ Beaches with fine sand: While not an advantage over mechanical rakes, sifters function optimally in dry, fine sand. In these environments, a fine screen can be used to remove small materials effectively. However, wet sand at the tideline often clogs sifters, so tide-line cleaning is not advised.
+![](https://i.ytimg.com/vi/z17nmI9I9Nk/hqdefault.jpg)
+
 
 
 
