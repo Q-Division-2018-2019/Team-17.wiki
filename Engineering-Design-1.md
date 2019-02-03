@@ -8,10 +8,10 @@
 
   |Questions|These questions help the designer to|
   |---------|-------------------------------------|
-  |What is exactly the machine is expected to do?| Form Objectives|
-  |How much time in a day the machine should work?| Form Objectives|
-  |What could be the working conditions of the machine?|Form Objectives|
-  |What is your concern towards the cost?|Form Objectives|
+  |What is exactly the machine is expected to do?| Form Objectives(Every single minute detailing in the machine will be known)|
+  |How much time in a day the machine should work?| Form Objectives(Helps to decide the approximate working time in a day and build it accordingly.)|
+  |What could be the working conditions of the machine?|Form Objectives(Helps us to decide the strength of machine.)|
+  |What is your concern towards the cost?|Form Objectives(Budget can be high or moderate or low cost and choose materials accordingly.)|
   |What should be the size of the machine?|Form Constraints|
   |How much trash should it store?|Form Constraints|
   |What should be the range of tracking system?|Form Constraints|
