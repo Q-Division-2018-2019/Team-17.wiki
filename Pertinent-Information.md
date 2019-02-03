@@ -1,7 +1,7 @@
 **Need Statement :** 
 As a part of sustainable development initiative, Government of India is very keen on building a machine which will be used for cleaning beaches.
 
-There were many beach cleaning machines made each one of them with unique functionality. Each one of them were efficient in one or the other way and a few of them were also on a very higher end in pricing. Some of them are:
+There were many beach cleaning machines made each one of them with unique functionality. Each one of them were efficient in one or the other way and a few of them were also on a very higher end in pricing. These were some of the existing solutions for the need statement:
 
   **1.SURF RAKE - TRACTOR-TOWED BEACH CLEANER MACHINE**
 
@@ -43,13 +43,149 @@ The sand sifter elevates the sand and utilizes a sifting screen to sieve the deb
  Beaches with fine sand: While not an advantage over mechanical rakes, sifters function optimally in dry, fine sand. In these environments, a fine screen can be used to remove small materials effectively. However, wet sand at the tideline often clogs sifters, so tide-line cleaning is not advised.
 ![](https://i.ytimg.com/vi/z17nmI9I9Nk/hqdefault.jpg)
 
-* This is a machine which cleans the surface of beach and also filters the sand.
+* This is a machine which cleans the surface of beach and also filters the sand for tiny impurities.
 * The components of the machine are:
 
 
   |Components|Work|
   |----------|----|
   |
+
+
+
+
+
+
+**3.RF controlled machines**
+
+RF Controlled Garbage Cleaners can be a big relief for this task of cleaning garbage from the places like beach. Here this system is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism. Chain and sprocket based system transmits the power from the electrical motors to the wheels. The system is driven by a microcontroller powered circuitry PCB. Another PCB consists of directional push buttons used to transmit directional commands through rf. The receiver circuit receives these commands and the microprocessor processes these commands to drive the motors as well as the lifter mechanism motor accordingly. The lifter mechanism consists of a chain sprocket arrangement to drive the garbage lifter.
+Collectively these three electrical motors can we wirelessly driven by a Radio Frequency based Remote control. Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh, which separates the beach sand from the garbage.
+
+  * There are three electric motors two to drive the machine and one for the cleaning purpose. 
+  * There is dirt bag for the trash  collection.
+  * 
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   
 
 
