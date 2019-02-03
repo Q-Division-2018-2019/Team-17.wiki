@@ -49,7 +49,8 @@ The sand sifter elevates the sand and utilizes a sifting screen to sieve the deb
 
   |Components|Work|
   |----------|----|
-  |
+  |Front Plow Device| moving and contouring|
+  
   
 
 
@@ -66,6 +67,11 @@ Collectively these three electrical motors can we wirelessly driven by a Radio F
 ![](https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
 
  * This machine is very similar to Surface rake machine but this one can be controlled by RF(Radio frequency) or simply by remote.
+  |Components|Work|
+  |----------|----|
+  |Shaft chain and rods|Mechanical Movements of the belt|
+  |DC Motors|Rotation of the conveyor belt|
+  
 
 **4. Modular Robot used as Beach cleaner**
 
@@ -87,7 +93,30 @@ One of the most complex and crucial tasks of the proposed beach cleaner setup of
 HSV Color Space The regular Red-Green-Blue (RGB) color system is represented by a cube delimited in Cartesian color space, which linearly combines red, blue and green colors and it is widely used in software development, but is not a good choice for object detection because the RGB components are not distinctive enough to separate an object apart from another in an image [9].
 The Hue-Saturation-Lightness (HSV) color space defines colors according to its hue, saturation and luminescence. It matches people’s visual feeling better than RGB and other color spaces [10]. HSV representation is largely used in computer vision algorithms and is a better choice for object detection because usually each object in an image has a different hue level.
 
+ULTRASONIC SENSOR(AURDINO PROGRAMMED):
+![](https://hackster.imgix.net/uploads/attachments/327620/hy-srf05-top_OANZvS9lkN.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+The ultrasonic sensor measures the distance of the nearest object, sending the result to the serial port. It can work from 2 cm to 3 m. It measures the time spent by the signal to reach the object and return to the sensor.
+Connections:
 
+* Vcc -> 5 V
+* Trig -> pin 13 (digital pin)
+* Echo -> pin 12 (digital pin)
+* Out ->
+* GND -> GND
+Technical Specifications:
+* Power Supply − +5V DC
+* Quiescent Current − <2mA
+* Working Current − 15mA
+* Effectual Angle − <15°
+* Ranging Distance − 2cm – 400 cm/1″ – 13ft
+* Resolution − 0.3 cm
+* Measuring Angle − 30 degree
+The ultrasonic sensor uses sonar to determine the distance to an object. Here’s what happens:
+
+* The transmitter (trig pin) sends a signal: a high-frequency sound.
+* When the signal finds an object, it is reflected and…
+* … the transmitter (echo pin) receives it.
+![](https://i0.wp.com/randomnerdtutorials.com/wp-content/uploads/2013/11/How-ultrasonic-sensor-works.jpg?w=700&ssl=1)
 
 
 
