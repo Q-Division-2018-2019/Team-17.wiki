@@ -43,6 +43,16 @@ The sand sifter elevates the sand and utilizes a sifting screen to sieve the deb
  Beaches with fine sand: While not an advantage over mechanical rakes, sifters function optimally in dry, fine sand. In these environments, a fine screen can be used to remove small materials effectively. However, wet sand at the tideline often clogs sifters, so tide-line cleaning is not advised.
 ![](https://i.ytimg.com/vi/z17nmI9I9Nk/hqdefault.jpg)
 
+* This is a machine which cleans the surface of beach and also filters the sand.
+* The components of the machine are:
+
+
+  |Components|Work|
+  |----------|----|
+  |
+  
+
+
 
 
 
