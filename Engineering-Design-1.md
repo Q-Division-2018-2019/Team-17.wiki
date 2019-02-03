@@ -43,20 +43,20 @@
 ## Pairwise Comparision Chart
 
 |Objectives|Automatic|Moderate Cost|Work time should be more|Work in all climatic conditions|Work on both dry and wet soil|Score|
-|----------|--------|--------------------------|----------------|-------------|---------|
-|Automatic|*|1|1|1|1|5|
-|Moderate Cost|0|*|1|1|1|1|4|
-|Work time should be more|0|1|*|1|1|3|
-|Work in all climatic conditions|0|1|1|*|0|2|
-|Work on both dry and wet soil|0|0|0|1|*|1|
+|----------|--------|--------------------------|----------------|-------------|---------|------|
+|Automatic|*|1|1|1|1|4|
+|Moderate Cost|0|*|1|1|1|3|
+|Work time should be more|0|1|*|0|1|2|
+|Work in all climatic conditions|0|1|0|*|0|1|
+|Work on both dry and wet soil|0|0|0|0|*|0|
 
 
 ## Rank of Objectives
 1. Automatic
-2. Work on both dry and wet soil.
-3. Reasonability in costing(Moderate Cost)
+2. Reasonability in costing(Moderate Cost)
+3. Work time should be more .
 4. Work in all climatic conditions.
-5. Work time should be more 
+5. Work on both dry and wet soil.
 
 **Problem Definition Version 1.1**
 Design an efficient beach cleaning bot which could work for longer time, should work in all environments and detect the trash on its own(automatic) which should be moderate in pricing.The machine should work both on wet and dry sand.
