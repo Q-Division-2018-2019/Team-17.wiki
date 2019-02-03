@@ -50,13 +50,8 @@ The sand sifter elevates the sand and utilizes a sifting screen to sieve the deb
   |Components|Work|
   |----------|----|
   |Front Plow Device| moving and contouring|
-  
-  
-
-
-
-
-
+  |Engine|Forward Movement of the machine|
+  |Chasis|Framework of the machine|
 
 **3.RF controlled machines**
 
@@ -67,6 +62,7 @@ Collectively these three electrical motors can we wirelessly driven by a Radio F
 ![](https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
 
  * This machine is very similar to Surface rake machine but this one can be controlled by RF(Radio frequency) or simply by remote.
+
   |Components|Work|
   |----------|----|
   |Shaft chain and rods|Mechanical Movements of the belt|
