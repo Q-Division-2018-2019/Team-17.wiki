@@ -111,8 +111,7 @@ Technical Specifications:
 The ultrasonic sensor uses sonar to determine the distance to an object. Here’s what happens:
 
 * The transmitter (trig pin) sends a signal: a high-frequency sound.
-* When the signal finds an object, it is reflected and…
-* … the transmitter (echo pin) receives it.
+* When the signal finds an object, it is reflected and the transmitter (echo pin) receives it.
 ![](https://i0.wp.com/randomnerdtutorials.com/wp-content/uploads/2013/11/How-ultrasonic-sensor-works.jpg?w=700&ssl=1)
 
 
