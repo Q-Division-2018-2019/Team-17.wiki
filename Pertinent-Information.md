@@ -50,6 +50,7 @@ The sand sifter elevates the sand and utilizes a sifting screen to sieve the deb
   |Components|Work|
   |----------|----|
   |
+  
 
 
 
@@ -61,9 +62,82 @@ The sand sifter elevates the sand and utilizes a sifting screen to sieve the deb
 RF Controlled Garbage Cleaners can be a big relief for this task of cleaning garbage from the places like beach. Here this system is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism. Chain and sprocket based system transmits the power from the electrical motors to the wheels. The system is driven by a microcontroller powered circuitry PCB. Another PCB consists of directional push buttons used to transmit directional commands through rf. The receiver circuit receives these commands and the microprocessor processes these commands to drive the motors as well as the lifter mechanism motor accordingly. The lifter mechanism consists of a chain sprocket arrangement to drive the garbage lifter.
 Collectively these three electrical motors can we wirelessly driven by a Radio Frequency based Remote control. Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh, which separates the beach sand from the garbage.
 
-  * There are three electric motors two to drive the machine and one for the cleaning purpose. 
-  * There is dirt bag for the trash  collection.
-  * 
+  * There are three electric motors two of which are used to drive the vehicle and one is for cleaning purpose.
+![](https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
+
+ * This machine is very similar to Surface rake machine but this one can be controlled by RF(Radio frequency) or simply by remote.
+
+**4. Modular Robot used as Beach cleaner**
+
+As a modular robot, a requirement for the project was to develop it with a higher degree of structural robustness. To achieve this goal, the designed body of the robot was made of a 3mm thick aluminum plate. Its dimensions are 350 x 410 x 240 mm. Its construction and design, together with the materials used, grant the desired durability and endurance for a wide range of possible working environments.
+Main Unit The main unit is the body of the robot and continues the idea of a modular system, allowing the attachment of external actuators and sensors.
+Firstly, the wheel configuration had to be chosen. Concerning the desired tasks that the robot should perform, a differential drive configuration was adopted due to its superior performance for some sorts of jobs and its mechanical simplicity [5].
+The chosen wheel configuration is based on a fourwheel differential drive. Each pair of wheels is driven by an independent motor linked with a belt and pulley system, as depicted in Figure 1.
+Collecting System A frontal claw was designed and attached to the robot enabling it to collect cans from the ground. Its design was made in the shape of an excavator dumper, a well-known configuration used in dump trucks to collect trash. There are plenty of good gripper configurations for the specific task of cancollecting, as evidenced by Balch [3]. The chosen design is a power hungry configuration, but as the environment where the robot will operate has some challenges for can collecting (as semi-buried cans in the sand) and the battery used has plenty of useful energy, the choice was the most interesting one to be done.
+The claw, shown in Figure 2, is composed by two different parts: the upper and lower one. They were designed separately, turning the assembly and disassembly of the claw an easier task. These two parts are connected by a Futaba S3003 servomotor, responsible for the claw’s opening and closing movements. Making the claw with striped pieces of metal allows the robot to collect cans in an environment composed by sandy or clayey soil, reducing the drag force and granting that not much sand is collected together with the cans.
+The rising and lowering of the claw is granted by a pair of AX-12 servomotors. The chosen material for the claw manufacturing was a 2mm thick aluminum plate.
+Storage Compartment The last mechanical module of the robot is the storage compartment. This module is positioned on top of the main unit allowing the claw to unload the collected cans inside of it. It has a pair of AX-12 servomotors responsible for turning out the collected material into an appropriate depot. It can be seen at the top of the robot in Figure 3, which shows an isometric view of robot.
+The chosen material for the storage compartment manufacturing was a 2mm thick MDF plate. Its dimensions are 211 x 231 x 211 mm.
+![](https://www.researchgate.net/figure/Side-view-of-the-robot-depicting-the-pulley-system_fig12_310474598)
+
+COMPUTER VISION
+
+One of the most complex and crucial tasks of the proposed beach cleaner setup of the robot is the proper detection of cans and obstacles. A possible solution is to use an infrared depth sensor integrated to a camera, allowing a 3D reconstruction of the scenario. Kinect and Asus Xtion Pro are examples of systems that provide VGA resolution 3D measurement with high accuracy and affordable prices [6]. An intrinsic problem to this solution is that infrared sensors do not work well outdoors, turning it difficult to use these devices for activities such as can collecting at a beach [7].
+ 
+HSV Color Space The regular Red-Green-Blue (RGB) color system is represented by a cube delimited in Cartesian color space, which linearly combines red, blue and green colors and it is widely used in software development, but is not a good choice for object detection because the RGB components are not distinctive enough to separate an object apart from another in an image [9].
+The Hue-Saturation-Lightness (HSV) color space defines colors according to its hue, saturation and luminescence. It matches people’s visual feeling better than RGB and other color spaces [10]. HSV representation is largely used in computer vision algorithms and is a better choice for object detection because usually each object in an image has a different hue level.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
