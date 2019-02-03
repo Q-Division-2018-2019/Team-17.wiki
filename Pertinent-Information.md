@@ -52,7 +52,7 @@ The sand sifter elevates the sand and utilizes a sifting screen to sieve the deb
   |Front Plow Device| moving and contouring|
   |Engine|Forward Movement of the machine|
   |Chasis|Framework of the machine|
-
+  |Filter belt|To filter the sand from pollutants|
 **3.RF controlled machines**
 
 RF Controlled Garbage Cleaners can be a big relief for this task of cleaning garbage from the places like beach. Here this system is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism. Chain and sprocket based system transmits the power from the electrical motors to the wheels. The system is driven by a microcontroller powered circuitry PCB. Another PCB consists of directional push buttons used to transmit directional commands through rf. The receiver circuit receives these commands and the microprocessor processes these commands to drive the motors as well as the lifter mechanism motor accordingly. The lifter mechanism consists of a chain sprocket arrangement to drive the garbage lifter.
@@ -67,7 +67,8 @@ Collectively these three electrical motors can we wirelessly driven by a Radio F
   |----------|----|
   |Shaft chain and rods|Mechanical Movements of the belt|
   |DC Motors|Rotation of the conveyor belt|
-  
+  |RF Circuit|For controlling the machine through remote|
+  |Filter belt|To filter the sand from pollutants|
 
 **4. Modular Robot used as Beach cleaner**
 
