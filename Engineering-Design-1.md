@@ -8,6 +8,7 @@
 
   |Questions|These questions help the designer to|
   |---------|-------------------------------------|
+  |Whether the machine should be remote controlled or Automatic?|Form Objectives(The machine should be automatic)|
   |On what type of sand does the machine should work?| Form Objectives(The machine should be working on both dry and wet sand.)|
   |How much time in a day the machine should work?| Form Objectives(The machine should clean the area atleast twice in a day.)|
   |What could be the working conditions of the machine?|Form Objectives(Helps us to decide the strength of machine.)|
@@ -22,11 +23,11 @@
 
   |Observation and from Lit.Survey|Requirements|
   |-------------------------------|------------|
-  |Automatic|Machine Vision|
-  |Long Battery backup|High AH battery|
-  |Fast Operation|High rpm servo motors|
-  |Proper weight management|Heavy materials should be avoided if possible|
-  |Accurate Picking|High resolution sensors|
+  |Automatically Identify the trash|Track the object and go towards it.|
+  |Beaches being tourist places work load on the machine would be high|High AH battery also keeping weight of machine in mind|
+  |Cleaning process should be as faster are possible to maintain cleanliness|High rpm servo motors|
+  |Proper weight management|Instead of using large batteries we can use customize the battery usage.|
+  |The maintenance cost should be less|The materials used should work for long time.|
 
  ## List of design objectives
 
@@ -41,30 +42,32 @@
 
 ## Pairwise Comparision Chart
 
-|Objectives|Accuracy|Reasonabiliity in Costing|Long range tracking|Operational Saftey|Score|
+|Objectives|Automatic|Moderate Cost|Work time should be more|Work in all climatic conditions|Work on both dry and wet soil|Score|
 |----------|--------|--------------------------|----------------|-------------|---------|
-|Accuracy|*|1|1|1|3|
-|Reasonability in costing|0|*|0|1|1|
-|Long range tracking|0|1|*|1|2|
-|Operational Safety|0|0|0|*|0|
+|Automatic|*|1|1|1|1|5|
+|Moderate Cost|0|*|1|1|1|1|4|
+|Work time should be more|0|1|*|1|1|3|
+|Work in all climatic conditions|0|1|1|*|0|2|
+|Work on both dry and wet soil|0|0|0|1|*|1|
 
 
 ## Rank of Objectives
-1. Accuracy
-2. Long Range tracking
-3. Reasonability in costing
-4. Operational Safety
-5. Easy operation
+1. Automatic
+2. Work on both dry and wet soil.
+3. Reasonability in costing(Moderate Cost)
+4. Work in all climatic conditions.
+5. Work time should be more 
 
 **Problem Definition Version 1.1**
-Design an efficient beach cleaning bot which could work for longer time, should work in all environments and detect the trash on its own which should be cost effective.The machine should work both on wet and dry sand.
+Design an efficient beach cleaning bot which could work for longer time, should work in all environments and detect the trash on its own(automatic) which should be moderate in pricing.The machine should work both on wet and dry sand.
  **Constraints**
- 1. Size should not be more than (3*3*3)cubic.ft.
- 2. That range of the sensor should be atleast 10ft.
- 3. Cost should not be more than 10000.
+ 1. Size should not be more than _______ cubic.ft.
+ 2. That range of the sensor should be at least ____ ft.
+ 3. Cost should not be more than ________.
+ 
 
 **Problem Definition Version 1.2**
-Design an efficient beach cleaning bot which should work for longer time ,should work in all environments and detect the trash on its own .The machine should work both on wet and dry sand. The size of the machine should not be more than (3*3*3)cubic.ft, weight should not be more than 5Kg and machine should not cost more than 10000 rupees. The machine should identify trash upto 10ft.
+Design an efficient beach cleaning bot which should work for longer time ,should work in all environments and detect the trash on its own(automatic)which should be moderate in pricing .The machine should work both on wet and dry sand. The size of the machine should not be more than (3*3*3)cubic.ft, weight should not be more than ___Kg and machine should not cost more than ______ rupees. The machine should identify trash up to _____ft.
 
 **Functions**
 
@@ -74,7 +77,7 @@ Design an efficient beach cleaning bot which should work for longer time ,should
 
 **Problem definition version 1.3**
 
-Design an efficient beach cleaning bot which should work for longer time,should work in all environments and detect the trash on its own. The machine should work both on wet and dry sand.The size of the machine should not be more than (3*3*3)cubic.ft and weight should not exceed 5Kg. The machine should identify trash upto 10ft. The machine should not cost more than 10000 rupees. The machine should notify with a beep sound once the bin is filled completely and after cleaning operations are over it should level the sand.
+Design an efficient beach cleaning bot which should work for longer time,should work in all environments and detect the trash on its own(automatic)which should be moderate in pricing. The machine should work both on wet and dry sand.The size of the machine should not be more than (3*3*3)cubic.ft and weight should not exceed 5Kg. The machine should identify trash upto 10ft. The machine should not cost more than 10000 rupees. The machine should notify with a beep sound once the bin is filled completely and after cleaning operations are over it should level the sand.
 
 
 
