@@ -119,7 +119,7 @@ The ultrasonic sensor uses sonar to determine the distance to an object. Here’
 The basic materials we will be using in our project and detailed description of each of them:
 
 
-**Aurdino Uno.**
+**Arduino Uno.**
    
 Digital Pins
 In addition to the specific functions listed below, the digital pins on an Arduino board can be used for general purpose input and output via the pinMode(), digitalRead(), and digitalWrite() commands. Each pin has an internal pull-up resistor which can be turned on and off using digitalWrite() (w/ a value of HIGH or LOW, respectively) when the pin is configured as an input. The maximum current per pin is 40 mA.
