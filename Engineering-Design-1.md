@@ -48,7 +48,7 @@
 |Moderate Cost|0|*|1|1|1|3|
 |Work time should be more|0|1|*|0|1|2|
 |Work in all climatic conditions|0|1|0|*|0|1|
-|Work on both dry and wet soil|0|0|0|0|*|0|
+|Work on both dry and wet sand|0|0|0|0|*|0|
 
 
 ## Rank of Objectives
