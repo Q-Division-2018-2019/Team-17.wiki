@@ -34,7 +34,7 @@
   |Sl.no|Objectives|
   |-----|----------|
   |01|Work time should be more|
-  |02|Work on both wet and dry soil|
+  |02|Work on both wet and dry sand|
   |03|Automatic|
   |04|Moderate cost|
   |05|Work in all climatic conditions(Resistive towards natural phenomenon.)|
