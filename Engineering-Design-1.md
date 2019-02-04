@@ -56,7 +56,7 @@
 2. Reasonability in costing(Moderate Cost)
 3. Work time should be more .
 4. Work in all climatic conditions.
-5. Work on both dry and wet soil.
+5. Work on both dry and wet sand.
 
 **Problem Definition Version 1.1**
 Design an efficient beach cleaning bot which could work for longer time, should work in all environments and detect the trash on its own(automatic) which should be moderate in pricing.The machine should work both on wet and dry sand.
