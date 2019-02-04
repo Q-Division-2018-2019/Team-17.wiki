@@ -157,8 +157,6 @@ Robot arms are usually referred to in terms of degrees of freedom (DOF). This te
 
 Robot arms vary in use, but most are capable of pick-and-place operation, while some are equipped for CNC work, laser engraving, and even 3D printing, all in one machine. 
 
-![](https://i.all3dp.com/wp-content/uploads/2018/06/26143546/theghizmo-instructables-180625.jpg)
-
 
 
 
