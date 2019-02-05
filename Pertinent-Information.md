@@ -158,6 +158,24 @@ Robot arms are usually referred to in terms of degrees of freedom (DOF). This te
 Robot arms vary in use, but most are capable of pick-and-place operation, while some are equipped for CNC work, laser engraving, and even 3D printing, all in one machine. 
 
 
+The technology used for object detection is Computer Vision toolbox program **MATHWORK ** with  associated **Arduino functions.**
+
+**Computer Vision System toolbox**
+
+Computer Vision System Toolbox™ provides algorithms, functions, and apps for designing and simulating computer vision and video processing systems. You can perform feature detection, extraction, and matching, as well as object detection and tracking. For 3D computer vision, the system toolbox supports single, stereo, and fisheye camera calibration; stereo vision; 3D reconstruction; and 3D point cloud processing.
+
+Algorithms for deep learning and machine learning enable you to detect faces, pedestrians, and other common objects using pretrained detectors. You can train a custom detector using ground truth labeling with training frameworks such as Faster R-CNN and ACF. You can also classify image categories and perform semantic segmentation.
+
+Algorithms are available as MATLAB® functions, System objects™, and Simulink® blocks. For rapid prototyping and embedded system design, the system toolbox supports fixed-point arithmetic and C-code generation.
+
+The Data can be shares between Matlab and Arduino working on same device through **MATuino technique**
+  
+
+Reference :  http://matlabarduinorobotics.blogspot.com/
+
+
+Video reference for Computer Vision toolbox : https://www.youtube.com/watch?v=9_6utqvsCtA
+
 
 
 
