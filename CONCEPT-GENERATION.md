@@ -5,7 +5,7 @@ Problem definition:  Design an efficient beach cleaning bot which should work fo
 
 # 2.2: List the inputs, outputs of the system and represent black box model.
   |INPUT|OUTPUT|
-  |*****|******|
+  |-----|------|
   
 
 
