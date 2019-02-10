@@ -26,6 +26,14 @@ Problem definition:  Design an efficient beach cleaning bot which should work fo
 ![fun2 3](https://user-images.githubusercontent.com/46927161/52535714-c8849100-2d77-11e9-94e9-374a973ccee2.gif)
 ![fun4](https://user-images.githubusercontent.com/46927161/52535721-d20df900-2d77-11e9-92b4-47315441c6ec.jpg)
 
+Morphological Chart
+
+
+
+||Mean 1|Mean 2|Mean 3|Mean 4|
+|-|------|------|------|------|
+|
+
 
   
 
