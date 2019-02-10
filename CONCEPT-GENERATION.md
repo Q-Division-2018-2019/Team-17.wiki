@@ -18,6 +18,10 @@ Problem definition:  Design an efficient beach cleaning bot which should work fo
 * Cleaning of the Trash.
 * Notifing once the strorage bin is filled.
 
+![functional tree](https://user-images.githubusercontent.com/46927161/52535703-b9054800-2d77-11e9-93b1-17821d755f89.gif)
+
+**2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)**
+
 
 
   
