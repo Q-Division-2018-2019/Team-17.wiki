@@ -22,6 +22,9 @@ Problem definition:  Design an efficient beach cleaning bot which should work fo
 
 **2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)**
 
+![function 1](https://user-images.githubusercontent.com/46927161/52535708-c02c5600-2d77-11e9-8a31-72750f4493ba.png)
+![fun2 3](https://user-images.githubusercontent.com/46927161/52535714-c8849100-2d77-11e9-94e9-374a973ccee2.gif)
+![fun4](https://user-images.githubusercontent.com/46927161/52535721-d20df900-2d77-11e9-92b4-47315441c6ec.jpg)
 
 
   
