@@ -1,0 +1,12 @@
+# 2.1: Formulate the problem definition by listing objectives, constraints and functions.
+
+
+Problem definition:  Design an efficient beach cleaning bot which should work for longer time,should work in all environments and detect the trash on its own(sense, recognize and track) which should be moderate in pricing. The machine should work both on wet and dry sand. The size of the machine should not be more than (3x3x3) cubic.ft and weight should not exceed 10 Kg. The machine should identify trash upto 5 ft. The machine should not cost more than Rs 10000. The machine should notify with a beep sound once the bin is filled completely and after cleaning operations are over it should level the sand surface.
+
+# 2.2: List the inputs, outputs of the system and represent black box model.
+
+
+
+
+
+
