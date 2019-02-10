@@ -9,6 +9,8 @@ Problem definition:  Design an efficient beach cleaning bot which should work fo
   |1. Sample Images of trash(Data)|1. Identifing the trash in image|
   |2. D.C. Battery(Energy)|2.Working of electrical & electronic components|
 
+![black box](https://user-images.githubusercontent.com/46927161/52535655-0af99e00-2d77-11e9-86b4-c34f73ea96fd.jpg)
+
 
   
 
