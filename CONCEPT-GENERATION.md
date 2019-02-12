@@ -30,15 +30,14 @@ Morphological Chart
 
 
 
-|SI No|Mean 1|Mean 2|Mean 3|Mean 4|
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|-----|------|------|------|------|
+|Sensing the Object|Proximity Sensors|Photoelectric Sensors|Segmentation and template matching|Pixel Sensor|
+|Tracking|Image Processing toolbox|Computer vision toolbox|Open CV|Tensorflow using python|Ultrasonic Sensors|
+|Movement of bot||Mechanical Legs|Chain Drive|Wheel Drive|
+|Collecting trash|Robotic Arm|Sifter Mechanism|Raking Using Conveyors belt|Vaccum cleaning|
 
-|1.   |------|------|------|------|
 
-|2.   |------|------|------|------|
-
-|3.   |------|------|------|------|
-
-|4.   |------|------|------|------|
 
 
 
