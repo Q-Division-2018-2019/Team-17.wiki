@@ -56,6 +56,10 @@ Assign Weightage for the stated objectives
  |Efficiency in cleaning|6|
  |Cost|5|
 
+![untitled](https://user-images.githubusercontent.com/46927161/52647363-95263b80-2f0a-11e9-9bf9-971678604823.jpg)
+
+
+
  
 
 
