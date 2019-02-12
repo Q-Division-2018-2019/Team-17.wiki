@@ -38,9 +38,9 @@ Below are the concepts developed.
 
 
 Below are the identified and prioritized objectives.
-1.  Accuracy in Sensing
+1. Accuracy in Sensing
 2. Precision tracking
-3. Fast motion
+3. Fast motion(movement)
 4. Efficient in Cleaning
 5. Cost
 
