@@ -60,7 +60,7 @@ Assign Weightage for the stated objectives
 
 ![untitled1](https://user-images.githubusercontent.com/46927161/52647379-9bb4b300-2f0a-11e9-9507-5238cc5418e5.jpg)
 ![untitled2](https://user-images.githubusercontent.com/46927161/52647385-a0796700-2f0a-11e9-9b83-48c30f1cdfa6.jpg)
-
+![untitled3](https://user-images.githubusercontent.com/46927161/52647403-a7a07500-2f0a-11e9-934f-c2751d43e73d.jpg)
  
 
 
