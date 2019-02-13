@@ -44,7 +44,7 @@ Below are the identified and prioritized objectives.
 4. Efficient in Cleaning
 5. Cost
 
-PUGH Chart 
+
 
 Assign Weightage for the stated objectives
 
@@ -56,6 +56,9 @@ Assign Weightage for the stated objectives
  |Fast Motion|6|
  |Efficiency in cleaning|6|
  |Cost|5|
+
+PUGH Chart
+
 
 ![untitled](https://user-images.githubusercontent.com/46927161/52647363-95263b80-2f0a-11e9-9bf9-971678604823.jpg)
 
