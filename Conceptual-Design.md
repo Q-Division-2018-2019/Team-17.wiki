@@ -44,6 +44,7 @@ Below are the identified and prioritized objectives.
 4. Efficient in Cleaning
 5. Cost
 
+PUGH Chart 
 
 Assign Weightage for the stated objectives
 
