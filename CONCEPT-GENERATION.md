@@ -34,7 +34,6 @@ Morphological Chart :
 |-----|------|------|------|------|
 |Sensing the Object|Proximity Sensors|Photoelectric Sensors|Segmentation and template matching|Pixel Sensor|
 |Tracking|Image Processing toolbox|Computer vision toolbox|Open CV|Tensorflow using python|Ultrasonic Sensors|
-
 |Movement of bot|Ball wheels |Mechanical Legs|Chain Drive| Steering Wheel Drive|
 |Picking the trash|Robotic Arm|Sifter Mechanism|Raking Using Conveyors belt|Vacuum cleaning|
 |storing it in bin|Robotic Arm|Lifting mechanisms|
