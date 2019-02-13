@@ -51,7 +51,7 @@ Assign Weightage for the stated objectives
 
  |Objectives|Weightage|
  |----------|---------|
- |Accuracy|10|
+ |Accuracy in Sensing|10|
  |Precision tracking|8|
  |Fast Motion|6|
  |Efficiency in cleaning|6|
