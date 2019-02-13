@@ -2,6 +2,10 @@
 
 Below are the concepts developed.
 
+Design 1:
+  Sensing the image by Ultrasonic Sensor.
+  Transferring it by
+
 
 
 
