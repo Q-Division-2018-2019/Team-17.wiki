@@ -5,7 +5,7 @@
 5.	Stroring of trash
 
 
-             |Tracking| 	|Cleaning or collecting	Movement|	|Storing|     |Detection and sensing|
+|       |      |Tracking| 	|Cleaning or collecting	Movement|	|Storing|     |Detection and sensing|
              |--------|         |-------------------------------|       |--------|    |---------------------|
 |Data |      |  YES   |        	|             NO        	|       |   NO   |    |         NO          |	                          |    NO	|             |NO|
 |Material|
