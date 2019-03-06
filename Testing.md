@@ -6,7 +6,8 @@
 
 
              |Tracking| 	|Cleaning or collecting	Movement|	|Storing|  |Detection and sensing|
-|Data |    	|YES|        	|  NO	|                                  |  NO|       |      NO|
+             ----------         ---------------------------------       ---------  -----------------------
+|Data |      |     YES|        	|  NO	|                                  |  NO|       |      NO|
 |Energy|
 	         |NO|	            |NO|	                          |    NO	|             |NO|
 |Material|
