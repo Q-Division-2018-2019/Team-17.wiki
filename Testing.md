@@ -6,12 +6,12 @@
 
 
              |Tracking| 	|Cleaning or collecting	Movement|	|Storing|  |Detection and sensing|
-Data     	|YES|        	|  NO	|                                  |  NO|       |   	NO|
-Energy
+|Data |    	|YES|        	|  NO	|                                  |  NO|       |      NO|
+|Energy|
+	         |NO|	            |NO|	                          |    NO	|             |NO|
+|Material|
 	NO	NO	       NO	NO
-Material
-	NO	NO	       NO	NO
-Spatial
+|Spatial|
 	YES	NO	      NO	NO
 
 •	The information about the presence of trash is sent to tracking and movement section.
