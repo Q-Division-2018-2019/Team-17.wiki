@@ -3,14 +3,17 @@
 3.	Movement
 4.	Cleaning or collecting
 5.	Stroring of trash
-		Tracking 	Cleaning or collecting	Movement	Storing
-Detection and sensing	Data 	YES	NO	NO	NO
-	Energy
+
+
+             |Tracking| 	|Cleaning or collecting	Movement|	|Storing|  |Detection and sensing|
+Data     	YES     	NO	                                    NO          	NO
+Energy
 	NO	NO	       NO	NO
-	Material
+Material
 	NO	NO	       NO	NO
-	Spatial
+Spatial
 	YES	NO	      NO	NO
+
 •	The information about the presence of trash is sent to tracking and movement section.
 •	The wires are connected between sensing and tracking parts.
 		Detection and sensing	Cleaning or collecting	Movement	Storing
