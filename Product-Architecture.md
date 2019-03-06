@@ -11,3 +11,10 @@
 •	The wires are connected between sensing and tracking parts.
 		
 
+![2](https://user-images.githubusercontent.com/46917837/53882692-099d5780-403d-11e9-87a5-60c422948bc8.PNG)
+
+
+•	The battery linked up gives energy to detection and sensing section.
+•	The sifter gets switched on when the bot reaches near target.
+•	The sifter gets energy from battery.
+		
