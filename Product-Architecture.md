@@ -18,3 +18,14 @@
 •	The sifter gets switched on when the bot reaches near target.
 •	The sifter gets energy from battery.
 		
+![3](https://user-images.githubusercontent.com/46917837/53882694-0ace8480-403d-11e9-9415-02643c59b9f6.PNG)
+
+
+
+
+
+
+•	The picked trash notifies about the bin notification.
+•	The conveyor belt drops the trash to the storage.
+•	The storage bin is attached to end of the Collecting sub system.
+
