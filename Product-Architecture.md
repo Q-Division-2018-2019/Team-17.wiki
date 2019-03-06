@@ -29,3 +29,8 @@
 •	The conveyor belt drops the trash to the storage.
 •	The storage bin is attached to end of the Collecting sub system.
 
+![4](https://user-images.githubusercontent.com/46917837/53882696-0d30de80-403d-11e9-8970-00b8837d8a5b.PNG)
+
+•	The movement subsystem sends data to cleaning and collecting subsystem .
+
+
