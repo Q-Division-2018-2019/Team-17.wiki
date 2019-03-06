@@ -33,4 +33,8 @@
 
 •	The movement subsystem sends data to cleaning and collecting subsystem .
 
+![5](https://user-images.githubusercontent.com/46917837/53882699-0f933880-403d-11e9-905b-5986889326fb.PNG)
+
+•	The storing function sends  the information that bin is filled to sensing subsystem.
+
 
