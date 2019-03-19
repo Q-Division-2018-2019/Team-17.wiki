@@ -1,6 +1,9 @@
-3-D Model
+# 3-D Model
 
 ![14](https://user-images.githubusercontent.com/46926054/54630662-60c11480-4aa0-11e9-917d-9c067d871cff.jpeg)
+![24](https://user-images.githubusercontent.com/46926054/54630867-d331f480-4aa0-11e9-84b2-dd7218eec514.jpeg)
+![34](https://user-images.githubusercontent.com/46926054/54630879-d88f3f00-4aa0-11e9-8af0-09d09dc4a759.jpeg)
+
 
 
 
