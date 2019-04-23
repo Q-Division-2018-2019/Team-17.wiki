@@ -1,1 +1,7 @@
-Abstract
+     A country's prosperity is measured by its tourism. Every country or state aims to be the hub for tourists. It helps in the overall development of that region. We see many places in Karnataka, that are identified as tourist place of national importance getting huge funds for development. The main aim of any governments is to maintain cleanliness, dignity and law in the tourist places.
+
+     India's most successful and famous project is Swach Bharat Abhiyan. The aim of this project is to make India a clean country by 2020. Also, another such ambitious project is Make in India. If India gets these 2 projects fired for next 10 years, India will definitely beat its all other counterparts.
+
+    Engineering Exploration course project was "Beach Cleaning Bot". As explained above, need of the hour is intelligent smart cleaning solutions. We already see many cleaning machines which are not that successful. That is mainly due to lack of automation. 
+
+    In this smart era, we combine the intelligence with already existing solutions in  the market. The summary of this course project is the bot is fitted with the webcam, the webcam takes the image and sends to matlab. Matlab tries to match it with the trash template already saved. If the image matches, then the matlab also directs the arduino board through which the motors activates and picks the trash. Else, the matlab directs arduino not leave it and go further and searches the trash again.
