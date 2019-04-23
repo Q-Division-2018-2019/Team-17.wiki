@@ -1,4 +1,4 @@
-# # SUBSYSTEM : Trash Collection
+#  SUBSYSTEM : Trash Collection
 
 Fabrication : In order to pick the trash we have made a continuous conveyor picking mechanism which picks through the metallic tines provided and stores in the bin.
 
@@ -7,6 +7,7 @@ Interaction Details : Even this subsystem gets the data from sensing system and 
 Materials Used for this Subsystem 
 
 |Sl.no|Material|Quantity|Description|
+|-----|--------|--------|-----------|
 |1.|Nylon Belt|(60*15)cms|For the conveyor system|
 |2.|Metal Sheet with pores|(6*7)cm-7|Tines on the conveyor to pick the trash|
 |3.|Two sided tape|Along the Length of tines|To attach it on the belt|
@@ -15,3 +16,6 @@ Materials Used for this Subsystem
 |6.|Rubber Grip mounted over the Nylon Rod|Along the circumference of the rod|To make the belt to move along the rod|
 |7.|Foam Sheet of 10mm thickness|(15*2)cm -2,13cm long piece connecting them|The structure to hold the upper rod of the conveyor|
 |8.|Nuts and Bolts|15 pairs|For attachment|
+
+Diagrams
+
