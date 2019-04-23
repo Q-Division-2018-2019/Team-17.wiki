@@ -17,3 +17,7 @@
 |3.|Motor Clamps|4|To attach the motors to the chassis| 
 |4.|Nuts and Bolts|8 pair|To attach the motor clamps with the chassis|
 |5.|Wheels with rubber grip|4|Wheels with 5in diameter|
+
+## Diagrams
+
+![IMG_20190324_133248 (1)](https://user-images.githubusercontent.com/46926054/56617963-dc355900-663e-11e9-8763-c47af42c3c25.jpg)
